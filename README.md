@@ -1,7 +1,7 @@
 # 676observer.info
 
-Static site (GitHub Pages): home page, privacy policy and terms for the Touch Calendar Google sign-in,
-plus a public Run Network status board (Cleo / claw 2026 / Door channels: Links, Topic).
+Static site (GitHub Pages): public Run Network status board for the household's personal AI
+assistants (Cleo, claw 2026) and home server (Door) — Links and Topic channels.
 
 ## Publishing rules (security)
 
@@ -12,9 +12,10 @@ This is a PUBLIC site and repo. Never publish:
 - Content: saved links, topics, summaries, messages, request IDs, or anything from Door.
 - Credentials or internal details: tokens, passwords, internal hostnames/IPs, mail routing details,
   security configuration specifics.
+- Unrelated machines/projects: this site covers the Muse agent network only.
 
-Safe to publish: generic channel status (operational/degraded), dated change-log lines in generic
-terms, and the privacy/security notes already on the page.
+Safe to publish: generic agent/channel status (operational/degraded), dated change-log lines in
+generic terms, and the privacy/security notes already on the page.
 
 Page hardening: static HTML only, no scripts, no external resources, restrictive CSP meta tag,
 no-referrer. Keep it that way.
