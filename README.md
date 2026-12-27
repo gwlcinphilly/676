@@ -1,7 +1,7 @@
 # 676observer.info
 
 Static site (GitHub Pages): public Run Network status board for the household's personal AI
-assistants (Cleo, claw 2026) and home server (Door) — Links and Topic channels.
+assistants (Cleo, claw 2026) — Links and Topic channels.
 
 ## Publishing rules (security)
 
@@ -9,10 +9,12 @@ This is a PUBLIC site and repo. Never publish:
 
 - Personal information: names beyond the public assistant names (Cleo, claw 2026), email addresses,
   home address, family details, account names.
-- Content: saved links, topics, summaries, messages, request IDs, or anything from Door.
+- Content: saved links, topics, summaries, messages, request IDs.
+- Internal systems: home servers or other internal machines, their names, roles, or status —
+  they are not public and must not be mentioned at all (Alfred, 2026-12-27).
 - Credentials or internal details: tokens, passwords, internal hostnames/IPs, mail routing details,
   security configuration specifics.
-- Unrelated machines/projects: this site covers the Muse agent network only.
+- Unrelated machines/projects: this site covers the Muse agents only.
 
 Safe to publish: generic agent/channel status (operational/degraded), dated change-log lines in
 generic terms, and the privacy/security notes already on the page.
