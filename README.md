@@ -24,5 +24,6 @@ no-referrer. Keep it that way.
 
 ## Updates
 
-Reviewed daily by Cleo (Run_Network). Each publish is a commit to `main` with Alfred's approval;
-GitHub Pages rebuilds automatically. If nothing changed, the page is left as is.
+Reviewed once a day, shortly after midnight (America/New_York), by an automatic check. It adds one generic line
+to "Recent changes" when the channels were active, and leaves the page as is otherwise. Everything else is changed
+by hand. Every commit to `main` must pass the security and privacy check first; GitHub Pages rebuilds automatically.
